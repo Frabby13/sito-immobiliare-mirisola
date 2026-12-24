@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Immobili in vendita e in affitto | [NOME AGENZIA]</title>
+  <meta name="description" content="Filtra per zona, prezzo, superficie e locali. Case, attici, loft e ville a [CITTÀ / ZONE].">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="Immobili in vendita e in affitto | [NOME AGENZIA]">
+  <meta property="og:description" content="Filtra per zona, prezzo, superficie e locali. Case, attici, loft e ville a [CITTÀ / ZONE].">
+  <meta property="og:image" content="https://DOMINIO-DA-INSERIRE/assets/img/villa-piscina-1-1620.webp">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/dati-immobili.js" defer></script>
+  <script src="assets/js/immobili.js" defer></script>
+</head>
+<body class="">
+  <a href="#contenuto" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-ombra focus:px-4 focus:py-3">Vai al contenuto</a>
+
+  <aside class="vt-barra fixed inset-y-0 left-0 z-30 hidden w-barra flex-col overflow-y-auto bg-ombra px-8 py-7 lg:flex">
+    <a href="index.html" class="flex min-h-11 items-center gap-3">
+        <svg class="h-9 w-7 flex-none text-ottone" viewBox="0 0 28 36" fill="none" stroke="currentColor" aria-hidden="true"><path d="M3 35V1h22v34M0 35h28"/><path d="M7 35V6l12 3.5v22L7 35"/><path d="M15.5 20v3"/></svg>
+        <span class="text-nota leading-tight tracking-[0.14em] uppercase">[NOME AGENZIA]</span>
+      </a>
+    <div class="min-h-6 flex-1"></div>
+    <nav aria-label="Principale">
+      <ul>
+          <li><a href="index.html" class="voce">Home</a></li>
+          <li><a href="immobili.html" class="voce" aria-current="page">Immobili</a></li>
+          <li><a href="vendi.html" class="voce">Vendi</a></li>
+          <li><a href="chi-siamo.html" class="voce">Chi siamo</a></li>
+          <li><a href="contatti.html" class="voce">Contatti</a></li>
+      </ul>
+    </nav>
+    <div class="min-h-6 flex-[2]"></div>
+    <div class="text-nota text-calce/80">
+      <address class="flex flex-col items-start not-italic">
+        <a href="contatti.html#recapiti" data-tel class="tocco hover:text-ottone"><span data-testo>[TELEFONO]</span></a>
+        <a href="contatti.html#recapiti" data-mail class="tocco hover:text-ottone"><span data-testo>[EMAIL]</span></a>
+      </address>
+      <p class="mb-3">[SOCIAL]</p>
+      <p>P.IVA [P.IVA]<br>REA [REA]</p>
+        <p class="flex gap-4"><a class="tocco hover:text-ottone" href="privacy.html">Privacy</a><a class="tocco hover:text-ottone" href="cookie.html">Cookie</a></p>
+    </div>
+  </aside>
+
+  <header class="sticky top-0 z-30 flex h-16 items-center justify-between gap-2 bg-ombra px-4 lg:hidden">
+      <a href="index.html" class="flex min-h-11 items-center gap-3">
+        <svg class="h-9 w-7 flex-none text-ottone" viewBox="0 0 28 36" fill="none" stroke="currentColor" aria-hidden="true"><path d="M3 35V1h22v34M0 35h28"/><path d="M7 35V6l12 3.5v22L7 35"/><path d="M15.5 20v3"/></svg>
+        <span class="text-nota leading-tight tracking-[0.14em] uppercase">[NOME AGENZIA]</span>
+      </a>
+    <div class="flex items-center">
+      <a href="contatti.html#recapiti" data-tel class="tocco justify-center" aria-label="Telefono">
+        <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+      </a>
+      <button type="button" popovertarget="menu" aria-expanded="false" class="tocco justify-center" aria-label="Apri il menu">
+        <svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="menu" popover class="menu-mobile" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="flex h-16 items-center justify-between px-4">
+      <a href="index.html" class="flex min-h-11 items-center gap-3">
+        <svg class="h-9 w-7 flex-none text-ottone" viewBox="0 0 28 36" fill="none" stroke="currentColor" aria-hidden="true"><path d="M3 35V1h22v34M0 35h28"/><path d="M7 35V6l12 3.5v22L7 35"/><path d="M15.5 20v3"/></svg>
+        <span class="text-nota leading-tight tracking-[0.14em] uppercase">[NOME AGENZIA]</span>
+      </a>
+      <button type="button" popovertarget="menu" popovertargetaction="hide" class="tocco justify-center" aria-label="Chiudi il menu">
+        <svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Principale, menu" class="px-margine py-8">
+      <ul>
+          <li><a href="index.html" class="flex min-h-16 items-center border-b border-calce/20 text-2xl tracking-[0.14em] uppercase aria-[current=page]:text-ottone">Home</a></li>
+          <li><a href="immobili.html" class="flex min-h-16 items-center border-b border-calce/20 text-2xl tracking-[0.14em] uppercase aria-[current=page]:text-ottone" aria-current="page">Immobili</a></li>
+          <li><a href="vendi.html" class="flex min-h-16 items-center border-b border-calce/20 text-2xl tracking-[0.14em] uppercase aria-[current=page]:text-ottone">Vendi</a></li>
+          <li><a href="chi-siamo.html" class="flex min-h-16 items-center border-b border-calce/20 text-2xl tracking-[0.14em] uppercase aria-[current=page]:text-ottone">Chi siamo</a></li>
+          <li><a href="contatti.html" class="flex min-h-16 items-center border-b border-calce/20 text-2xl tracking-[0.14em] uppercase aria-[current=page]:text-ottone">Contatti</a></li>
+      </ul>
+    </nav>
+    <div class="px-margine pb-8 text-calce/85">
+      <a href="contatti.html#recapiti" data-tel class="tocco"><span data-testo>[TELEFONO]</span></a><br>
+      <a href="contatti.html#recapiti" data-mail class="tocco"><span data-testo>[EMAIL]</span></a>
+    </div>
+  </div>
+
+  <main id="contenuto" class="min-h-svh lg:ml-barra">
+    <div class="px-margine pt-10 pb-6">
+      <h1 class="titolo">Immobili</h1>
+      <noscript><div class="py-10"><p class="misura">Per sfogliare gli immobili serve JavaScript. Chiamaci al [TELEFONO] o scrivi a [EMAIL]: ti mandiamo l'elenco aggiornato.</p></div></noscript>
+      <form id="filtri" class="solo-js mt-6 grid grid-cols-2 gap-x-6 gap-y-4 sm:grid-cols-3 xl:grid-cols-6" aria-label="Filtra gli immobili">
+        <div class="campo"><label for="contratto">Contratto</label><select id="contratto" name="contratto" class="controllo"><option value="">Compra o affitta</option><option value="vendita">Compra</option><option value="affitto">Affitta</option></select></div>
+        <div class="campo"><label for="tipologia">Tipologia</label><select id="tipologia" name="tipologia" class="controllo"><option value="">Tutte</option><option value="appartamento">Appartamento</option><option value="attico">Attico</option><option value="loft">Loft</option><option value="villa">Villa</option></select></div>
+        <div class="campo"><label for="zona">Zona</label><select id="zona" name="zona" class="controllo"><option value="">Tutte le zone</option><option value="centro-storico">Centro storico</option><option value="collina">Collina</option><option value="lungofiume">Lungofiume</option><option value="parco-nord">Parco Nord</option><option value="stazione">Stazione</option><option value="campagna">Campagna</option></select></div>
+        <div class="campo"><label for="prezzo">Prezzo massimo</label><select id="prezzo" name="prezzo" class="controllo" aria-describedby="nota-prezzo" disabled><option value="">Qualsiasi</option></select></div>
+        <div class="campo"><label for="superficie">Superficie minima</label><select id="superficie" name="superficie" class="controllo"><option value="">Qualsiasi</option><option value="50">50 m²</option><option value="80">80 m²</option><option value="100">100 m²</option><option value="150">150 m²</option><option value="250">250 m²</option><option value="400">400 m²</option></select></div>
+        <div class="campo"><label for="locali">Locali</label><select id="locali" name="locali" class="controllo"><option value="">Qualsiasi</option><option value="2">Almeno 2</option><option value="3">Almeno 3</option><option value="4">Almeno 4</option><option value="6">Almeno 6</option></select></div>
+        <p id="nota-prezzo" class="col-span-full text-nota text-calce/80">Per filtrare per prezzo scegli prima Compra o Affitta.</p>
+        <div class="col-span-full flex flex-wrap items-end justify-between gap-4 border-t border-calce/20 pt-4">
+          <p id="conteggio" class="cifre sottotitolo" aria-live="polite"></p>
+          <div class="flex flex-wrap items-end gap-x-6 gap-y-2">
+            <button type="button" data-azzera class="tocco collegamento">Azzera i filtri</button>
+            <div class="w-60"><div class="campo"><label for="ordine">Ordina per</label><select id="ordine" name="ordine" class="controllo"><option value="recenti">Prima i più recenti</option><option value="prezzo-su">Prezzo crescente</option><option value="prezzo-giu">Prezzo decrescente</option><option value="superficie-giu">Superficie decrescente</option><option value="superficie-su">Superficie crescente</option></select></div></div>
+          </div>
+        </div>
+      </form>
+    </div>
+    <div id="vuoto" class="border-t border-calce/20 px-margine py-16" hidden>
+      <h2 class="sottotitolo">Nessun immobile con questi filtri</h2>
+      <p id="suggerimento" class="misura mt-3"></p>
+      <div class="mt-6 flex flex-wrap gap-4">
+        <button type="button" id="allarga" class="pulsante"></button>
+        <button type="button" data-azzera class="pulsante">Azzera i filtri</button>
+      </div>
+    </div>
+    <ul id="risultati" class="scacchiera grid min-[90rem]:grid-cols-2"></ul>
+    <template id="modello-voce">
+      <li class="voce-immobile grid bg-pietra sm:grid-cols-2">
+        <a class="voce-foto zoomabile relative block aspect-[3/2] bg-notte sm:aspect-auto sm:min-h-80" tabindex="-1"><img class="riempi" width="1620" height="1080" alt=""></a>
+        <div class="flex flex-col justify-between gap-6 p-6 xl:p-8">
+          <div>
+            <h2 class="sottotitolo"><a class="hover:text-ottone"><span data-nome></span></a></h2>
+            <p class="mt-2 text-calce/85" data-zona></p>
+          </div>
+          <div>
+            <p class="cifre mb-3 text-2xl" data-prezzo></p>
+            <dl class="cifre grid grid-cols-3 gap-2 border-t border-calce/25 pt-3">
+              <div><dt class="text-nota text-calce/75">Superficie</dt><dd data-superficie></dd></div>
+              <div><dt class="text-nota text-calce/75">Locali</dt><dd data-locali></dd></div>
+              <div><dt class="text-nota text-calce/75">Classe</dt><dd data-classe></dd></div>
+            </dl>
+          </div>
+        </div>
+      </li>
+    </template>
+  </main>
+
+  <div class="lg:ml-barra">
+  <footer class="border-t border-calce/20 bg-ombra px-margine py-8 text-nota text-calce/80 lg:hidden">
+    <p class="mb-2">[NOME AGENZIA], [INDIRIZZO]</p>
+    <p class="flex flex-wrap gap-x-6"><a href="contatti.html#recapiti" data-tel class="tocco hover:text-ottone"><span data-testo>[TELEFONO]</span></a><a href="contatti.html#recapiti" data-mail class="tocco hover:text-ottone"><span data-testo>[EMAIL]</span></a></p>
+    <p class="mb-3">[SOCIAL]</p>
+    <p>P.IVA [P.IVA]<br>REA [REA]</p>
+        <p class="flex gap-4"><a class="tocco hover:text-ottone" href="privacy.html">Privacy</a><a class="tocco hover:text-ottone" href="cookie.html">Cookie</a></p>
+  </footer>
+  </div>
+</body>
+</html>

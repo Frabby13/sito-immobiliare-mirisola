@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scheda immobile | [NOME AGENZIA]</title>
+  <meta name="description" content="Foto, dati, planimetria e prenotazione della visita.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="Scheda immobile | [NOME AGENZIA]">
+  <meta property="og:description" content="Foto, dati, planimetria e prenotazione della visita.">
+  <meta property="og:image" content="https://DOMINIO-DA-INSERIRE/assets/img/villa-piscina-1-1620.webp">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/dati-immobili.js" defer></script>
+  <script src="assets/js/immobile.js" defer></script>
+  <script src="assets/js/form.js" defer></script>
+</head>
+<body class="pb-20 lg:pb-0">
+  <a href="#contenuto" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-ombra focus:px-4 focus:py-3">Vai al contenuto</a>
+
+  <aside class="vt-barra fixed inset-y-0 left-0 z-30 hidden w-barra flex-col overflow-y-auto bg-ombra px-8 py-7 lg:flex">
+    <a href="index.html" class="flex min-h-11 items-center gap-3">
+        <svg class="h-9 w-7 flex-none text-ottone" viewBox="0 0 28 36" fill="none" stroke="currentColor" aria-hidden="true"><path d="M3 35V1h22v34M0 35h28"/><path d="M7 35V6l12 3.5v22L7 35"/><path d="M15.5 20v3"/></svg>
+        <span class="text-nota leading-tight tracking-[0.14em] uppercase">[NOME AGENZIA]</span>
+      </a>
+    <div class="min-h-6 flex-1"></div>
+    <nav aria-label="Principale">
+      <ul>
+          <li><a href="index.html" class="voce">Home</a></li>
+          <li><a href="immobili.html" class="voce">Immobili</a></li>
+          <li><a href="vendi.html" class="voce">Vendi</a></li>
+          <li><a href="chi-siamo.html" class="voce">Chi siamo</a></li>
+          <li><a href="contatti.html" class="voce">Contatti</a></li>
+      </ul>
+    </nav>
+    <div class="min-h-6 flex-[2]"></div>
+    <div class="text-nota text-calce/80">
+      <address class="flex flex-col items-start not-italic">
+        <a href="contatti.html#recapiti" data-tel class="tocco hover:text-ottone"><span data-testo>[TELEFONO]</span></a>
+        <a href="contatti.html#recapiti" data-mail class="tocco hover:text-ottone"><span data-testo>[EMAIL]</span></a>
+      </address>
+      <p class="mb-3">[SOCIAL]</p>
+      <p>P.IVA [P.IVA]<br>REA [REA]</p>
+        <p class="flex gap-4"><a class="tocco hover:text-ottone" href="privacy.html">Privacy</a><a class="tocco hover:text-ottone" href="cookie.html">Cookie</a></p>
+    </div>
+  </aside>
+
+  <header class="sticky top-0 z-30 flex h-16 items-center justify-between gap-2 bg-ombra px-4 lg:hidden">
+      <a href="index.html" class="flex min-h-11 items-center gap-3">
+        <svg class="h-9 w-7 flex-none text-ottone" viewBox="0 0 28 36" fill="none" stroke="currentColor" aria-hidden="true"><path d="M3 35V1h22v34M0 35h28"/><path d="M7 35V6l12 3.5v22L7 35"/><path d="M15.5 20v3"/></svg>
+        <span class="text-nota leading-tight tracking-[0.14em] uppercase">[NOME AGENZIA]</span>
+      </a>
+    <div class="flex items-center">
+      <a href="contatti.html#recapiti" data-tel class="tocco justify-center" aria-label="Telefono">
+        <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+      </a>
+      <button type="button" popovertarget="menu" aria-expanded="false" class="tocco justify-center" aria-label="Apri il menu">
+        <svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="menu" popover class="menu-mobile" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="flex h-16 items-center justify-between px-4">
+      <a href="index.html" class="flex min-h-11 items-center gap-3">
+        <svg class="h-9 w-7 flex-none text-ottone" viewBox="0 0 28 36" fill="none" stroke="currentColor" aria-hidden="true"><path d="M3 35V1h22v34M0 35h28"/><path d="M7 35V6l12 3.5v22L7 35"/><path d="M15.5 20v3"/></svg>
+        <span class="text-nota leading-tight tracking-[0.14em] uppercase">[NOME AGENZIA]</span>
+      </a>
+      <button type="button" popovertarget="menu" popovertargetaction="hide" class="tocco justify-center" aria-label="Chiudi il menu">
+        <svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Principale, menu" class="px-margine py-8">
+      <ul>
+          <li><a href="index.html" class="flex min-h-16 items-center border-b border-calce/20 text-2xl tracking-[0.14em] uppercase aria-[current=page]:text-ottone">Home</a></li>
+          <li><a href="immobili.html" class="flex min-h-16 items-center border-b border-calce/20 text-2xl tracking-[0.14em] uppercase aria-[current=page]:text-ottone">Immobili</a></li>
+          <li><a href="vendi.html" class="flex min-h-16 items-center border-b border-calce/20 text-2xl tracking-[0.14em] uppercase aria-[current=page]:text-ottone">Vendi</a></li>
+          <li><a href="chi-siamo.html" class="flex min-h-16 items-center border-b border-calce/20 text-2xl tracking-[0.14em] uppercase aria-[current=page]:text-ottone">Chi siamo</a></li>
+          <li><a href="contatti.html" class="flex min-h-16 items-center border-b border-calce/20 text-2xl tracking-[0.14em] uppercase aria-[current=page]:text-ottone">Contatti</a></li>
+      </ul>
+    </nav>
+    <div class="px-margine pb-8 text-calce/85">
+      <a href="contatti.html#recapiti" data-tel class="tocco"><span data-testo>[TELEFONO]</span></a><br>
+      <a href="contatti.html#recapiti" data-mail class="tocco"><span data-testo>[EMAIL]</span></a>
+    </div>
+  </div>
+
+  <main id="contenuto" class="min-h-svh lg:ml-barra">
+    <div id="assente" class="px-margine py-24" hidden>
+      <h1 class="titolo">Immobile non trovato</h1>
+      <p class="misura mt-4">L'indirizzo non corrisponde a nessun annuncio. Forse l'immobile è già stato venduto o affittato, oppure il link è incompleto.</p>
+      <a href="immobili.html" class="pulsante mt-8">Guarda gli immobili</a>
+    </div>
+    <noscript><div class="px-margine py-16"><h1 class="titolo">Scheda immobile</h1><p class="misura mt-4">Per vedere la scheda serve JavaScript. Chiamaci al [TELEFONO] o scrivi a [EMAIL] e ti mandiamo foto e dati.</p></div></noscript>
+    <article id="scheda" class="solo-js">
+      <section class="relative lg:h-svh lg:min-h-[36rem]" aria-roledescription="galleria" aria-label="Foto dell'immobile">
+        <div class="relative h-[46svh] min-h-72 lg:static lg:h-auto">
+        <div id="soglia" class="vt-soglia absolute inset-0 overflow-hidden bg-notte">
+          <div id="palco" class="absolute inset-0 touch-pan-y select-none">
+            <img id="foto" class="scena attiva riempi duration-500" width="1620" height="1080" alt="" draggable="false" fetchpriority="high">
+          </div>
+        </div>
+        <div class="velo-basso pointer-events-none absolute inset-0 hidden lg:block"></div>
+        <button type="button" id="precedente" aria-label="Foto precedente" class="absolute top-[calc(50%-1.5rem)] lg:top-[42%] left-0 flex size-12 items-center justify-center bg-notte/55 hover:bg-notte/85"><svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+        <button type="button" id="seguente" aria-label="Foto successiva" class="absolute top-[calc(50%-1.5rem)] lg:top-[42%] right-0 flex size-12 items-center justify-center bg-notte/55 hover:bg-notte/85"><svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
+        </div>
+        <div class="px-margine pt-5 pb-1 lg:pointer-events-none lg:absolute lg:inset-x-0 lg:bottom-0 lg:pt-0 lg:pb-3">
+          <div class="flex flex-wrap items-end justify-between gap-x-10 gap-y-4">
+            <div>
+              <h1 class="titolo max-w-[22ch]" data-c="nome"></h1>
+              <p class="mt-2" data-c="zona"></p>
+              <p class="cifre mt-1 text-2xl" data-c="prezzo"></p>
+            </div>
+            <button type="button" id="apri-dettagli" class="pulsante pointer-events-auto bg-notte/55" aria-haspopup="dialog">Dettagli</button>
+          </div>
+          <div class="pointer-events-auto mt-2 flex items-center gap-4">
+            <p id="contatore" class="cifre flex-none"></p>
+            <div id="barre" class="flex flex-1 gap-2"></div>
+          </div>
+          <p id="annuncio" class="sr-only" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <dialog id="dettagli" class="pannello" aria-labelledby="titolo-dettagli">
+        <div class="p-6 sm:p-8">
+          <div class="flex items-center justify-between gap-4">
+            <h2 id="titolo-dettagli" class="sottotitolo">Dettagli</h2>
+            <button type="button" data-chiudi class="tocco collegamento justify-end">Chiudi</button>
+          </div>
+          <p class="cifre mt-4 text-2xl" data-c="prezzo"></p>
+          <p data-c="nome"></p>
+          <dl class="dati mt-6">
+            <div><dt>Tipologia</dt><dd data-c="tipologia"></dd></div><div><dt>Superficie</dt><dd data-c="superficie"></dd></div><div><dt>Locali</dt><dd data-c="locali"></dd></div><div><dt>Bagni</dt><dd data-c="bagni"></dd></div><div><dt>Piano</dt><dd data-c="piano"></dd></div><div><dt>Ascensore</dt><dd data-c="ascensore"></dd></div><div><dt>Classe energetica</dt><dd data-c="classe"></dd></div><div><dt>Spese condominiali</dt><dd data-c="spese"></dd></div>
+          </dl>
+          <a href="#prenota" data-chiudi class="pulsante mt-8 w-full">Prenota una visita</a>
+        </div>
+      </dialog>
+
+      <div class="grid gap-x-16 gap-y-12 px-margine py-14 xl:grid-cols-[minmax(0,1fr)_minmax(0,26rem)]">
+        <div class="flex min-w-0 flex-col gap-14">
+          <section>
+            <h2 class="sottotitolo">Com'è fatta</h2>
+            <p class="misura mt-4" data-c="descrizione"></p>
+          </section>
+          <section>
+            <h2 class="sottotitolo">Dati principali</h2>
+            <dl class="dati mt-4 grid gap-x-10 md:grid-cols-2">
+              <div><dt>Superficie</dt><dd data-c="superficie"></dd></div><div><dt>Locali</dt><dd data-c="locali"></dd></div><div><dt>Bagni</dt><dd data-c="bagni"></dd></div><div><dt>Piano</dt><dd data-c="piano"></dd></div><div><dt>Ascensore</dt><dd data-c="ascensore"></dd></div><div><dt>Riscaldamento</dt><dd data-c="riscaldamento"></dd></div><div><dt>Spese condominiali</dt><dd data-c="spese"></dd></div><div><dt>Anno di costruzione</dt><dd data-c="anno"></dd></div><div><dt>Stato</dt><dd data-c="stato"></dd></div>
+            </dl>
+          </section>
+          <section>
+            <h2 class="sottotitolo">Energia</h2>
+            <ul class="mt-4 grid max-w-md grid-cols-5 gap-1 sm:grid-cols-10" aria-label="Scala delle classi energetiche, da A4 a G">
+              <li class="flex h-11 items-center justify-center border border-calce/25" data-classe="A4">A4</li><li class="flex h-11 items-center justify-center border border-calce/25" data-classe="A3">A3</li><li class="flex h-11 items-center justify-center border border-calce/25" data-classe="A2">A2</li><li class="flex h-11 items-center justify-center border border-calce/25" data-classe="A1">A1</li><li class="flex h-11 items-center justify-center border border-calce/25" data-classe="B">B</li><li class="flex h-11 items-center justify-center border border-calce/25" data-classe="C">C</li><li class="flex h-11 items-center justify-center border border-calce/25" data-classe="D">D</li><li class="flex h-11 items-center justify-center border border-calce/25" data-classe="E">E</li><li class="flex h-11 items-center justify-center border border-calce/25" data-classe="F">F</li><li class="flex h-11 items-center justify-center border border-calce/25" data-classe="G">G</li>
+            </ul>
+            <dl class="dati mt-4 max-w-md"><div><dt>Classe energetica</dt><dd data-c="classe"></dd></div><div><dt>Indice di prestazione</dt><dd data-c="indice"></dd></div></dl>
+          </section>
+          <section class="grid gap-10 md:grid-cols-2">
+            <div>
+              <h2 class="sottotitolo">Planimetria</h2>
+              <img id="planimetria" class="mt-4 h-auto w-full" width="600" height="420" alt="" loading="lazy">
+              <p class="mt-2 text-nota text-calce/80">Schema indicativo, non in scala.</p>
+            </div>
+            <div>
+              <h2 class="sottotitolo">Dove si trova</h2>
+              <img id="mappa" class="mt-4 h-auto w-full" width="600" height="400" alt="" loading="lazy">
+              <p class="mt-2 text-nota text-calce/80">Posizione indicativa per zona. L'indirizzo lo diamo quando fissi la visita.</p>
+            </div>
+          </section>
+        </div>
+
+        <section id="prenota" class="scroll-mt-20 self-start bg-pietra p-6 sm:p-8 lg:scroll-mt-6" aria-labelledby="titolo-prenota">
+          <h2 id="titolo-prenota" class="sottotitolo">Prenota una visita</h2>
+          <p class="mt-2">Visita per <span data-c="riferimento"></span></p>
+          <form data-modulo="visita" method="post" class="mt-6 grid grid-cols-2 gap-x-5 gap-y-4" data-conferma="Ti ricontattiamo per confermare giorno e ora. Finché non ti confermiamo, l'appuntamento non è fissato.">
+            <input type="hidden" id="riferimento" name="riferimento">
+            <div class="campo col-span-full"><label for="v-nome">Nome e cognome</label><input id="v-nome" name="nome" type="text" class="controllo" required autocomplete="name" aria-describedby="v-nome-errore" data-manca="Scrivi il tuo nome."><p id="v-nome-errore" class="errore"></p></div>
+            <div class="campo col-span-full sm:col-span-1"><label for="v-tel">Telefono</label><input id="v-tel" name="telefono" type="tel" class="controllo" required autocomplete="tel" aria-describedby="v-tel-errore" data-manca="Scrivi un numero a cui chiamarti."><p id="v-tel-errore" class="errore"></p></div>
+            <div class="campo col-span-full sm:col-span-1"><label for="v-email">Email</label><input id="v-email" name="email" type="email" class="controllo" required autocomplete="email" aria-describedby="v-email-errore" data-manca="Scrivi la tua email."><p id="v-email-errore" class="errore"></p></div>
+            <div class="campo col-span-full sm:col-span-1"><label for="v-giorno">Giorno preferito</label><input id="v-giorno" name="giorno" type="date" class="controllo" required aria-describedby="v-giorno-errore" data-manca="Scegli un giorno."><p id="v-giorno-errore" class="errore"></p></div>
+            <div class="campo col-span-full sm:col-span-1"><label for="v-fascia">Fascia oraria</label><select id="v-fascia" name="fascia" class="controllo" required data-manca="Scegli una fascia oraria." aria-describedby="v-fascia-errore"><option value="">Scegli</option><option value="mattina">Mattina, 9–13</option><option value="pranzo">Pausa pranzo, 13–15</option><option value="pomeriggio">Pomeriggio, 15–19</option></select><p id="v-fascia-errore" class="errore"></p></div>
+            <div class="campo col-span-full"><label for="v-msg">Note (facoltative)</label><textarea id="v-msg" name="messaggio" class="controllo" rows="3"></textarea></div>
+            <div class="col-span-full">
+          <div class="flex items-start gap-3">
+            <input type="checkbox" id="v-privacy" name="privacy" required class="spunta mt-3" aria-describedby="v-privacy-errore">
+            <p class="py-2"><label for="v-privacy">Ho letto l'informativa privacy e acconsento a essere ricontattato.</label> <a class="collegamento" href="privacy.html">Leggi l'informativa</a></p>
+          </div>
+          <p id="v-privacy-errore" class="errore"></p>
+        </div>
+            <noscript><p class="col-span-full">Il modulo ha bisogno di JavaScript. Chiamaci al [TELEFONO] o scrivi a [EMAIL].</p></noscript>
+            <button type="submit" class="pulsante solo-js col-span-full">Prenota una visita</button>
+            <div data-esito tabindex="-1" role="status" class="col-span-full empty:hidden [&>p]:mb-2"></div>
+          </form>
+        </section>
+      </div>
+
+      <section class="border-t border-calce/20" aria-labelledby="titolo-simili">
+        <h2 id="titolo-simili" class="sottotitolo px-margine py-8">Immobili simili</h2>
+        <ul id="simili" class="grid md:grid-cols-3"></ul>
+        <template id="modello-simile">
+          <li class="bg-pietra">
+            <a class="group block">
+              <span class="zoomabile relative block aspect-[3/2] bg-notte"><img class="riempi" width="1620" height="1080" alt="" loading="lazy"></span>
+              <span class="block p-6">
+                <span class="block text-xl group-hover:text-ottone" data-nome></span>
+                <span class="mt-1 block text-calce/85" data-zona></span>
+                <span class="cifre mt-3 block" data-prezzo></span>
+              </span>
+            </a>
+          </li>
+        </template>
+      </section>
+
+      <div id="barra-azioni" class="fixed inset-x-0 bottom-0 z-20 grid grid-cols-2 gap-3 border-t border-ottone/40 bg-ombra p-3 lg:hidden">
+        <a href="contatti.html#recapiti" data-tel class="pulsante">Chiama</a>
+        <a href="#prenota" class="pulsante">Prenota una visita</a>
+      </div>
+    </article>
+  </main>
+
+  <div class="lg:ml-barra">
+  <footer class="border-t border-calce/20 bg-ombra px-margine py-8 text-nota text-calce/80 lg:hidden">
+    <p class="mb-2">[NOME AGENZIA], [INDIRIZZO]</p>
+    <p class="flex flex-wrap gap-x-6"><a href="contatti.html#recapiti" data-tel class="tocco hover:text-ottone"><span data-testo>[TELEFONO]</span></a><a href="contatti.html#recapiti" data-mail class="tocco hover:text-ottone"><span data-testo>[EMAIL]</span></a></p>
+    <p class="mb-3">[SOCIAL]</p>
+    <p>P.IVA [P.IVA]<br>REA [REA]</p>
+        <p class="flex gap-4"><a class="tocco hover:text-ottone" href="privacy.html">Privacy</a><a class="tocco hover:text-ottone" href="cookie.html">Cookie</a></p>
+  </footer>
+  </div>
+</body>
+</html>
