@@ -12,7 +12,7 @@
 
   function aggiornaPrezzi() {
     const contratto = modulo.elements.contratto.value;
-    prezzo.replaceChildren(new Option("Qualsiasi", ""));
+    prezzo.replaceChildren(new Option("Qualsiasi prezzo", ""));
     tetti[contratto].forEach((t) => prezzo.add(new Option("€ " + Sito.numero(t), t)));
   }
   modulo.addEventListener("change", (e) => { if (e.target.name === "contratto") aggiornaPrezzi(); });
@@ -20,7 +20,6 @@
 
   /* Scene */
   const scene = [...document.querySelectorAll("[data-scena]")];
-  const testi = [...document.querySelectorAll("[data-didascalia]")];
   const ridotto = matchMedia("(prefers-reduced-motion: reduce)");
   let attuale = 0;
   let fuoco = false;
@@ -36,11 +35,9 @@
   function mostra(i) {
     attuale = (i + scene.length) % scene.length;
     carica(attuale);
-    scene.forEach((s, n) => s.classList.toggle("attiva", n === attuale));
-    testi.forEach((t) => {
-      const suo = Number(t.dataset.didascalia) === attuale;
-      t.classList.toggle("attiva", suo);
-      t.inert = !suo;
+    scene.forEach((s, n) => {
+      s.classList.toggle("attiva", n === attuale);
+      s.inert = n !== attuale;
     });
     setTimeout(() => carica((attuale + 1) % scene.length), 2500);
   }
@@ -54,14 +51,11 @@
   document.addEventListener("visibilitychange", programma);
   ridotto.addEventListener("change", programma);
 
-  /* La casa non cambia sotto il puntatore della tastiera */
-  const didascalie = document.getElementById("didascalie");
-  didascalie.addEventListener("focusin", () => { fuoco = true; programma(); });
-  didascalie.addEventListener("focusout", () => { fuoco = false; programma(); });
-
-  didascalie.addEventListener("click", (e) => {
-    if (e.target.closest("a")) Sito.soglia(scene[attuale]);
-  });
+  /* La foto non cambia mentre è selezionata da tastiera; il clic apre la casa mostrata */
+  const contenitore = document.getElementById("scene");
+  contenitore.addEventListener("focusin", () => { fuoco = true; programma(); });
+  contenitore.addEventListener("focusout", () => { fuoco = false; programma(); });
+  contenitore.addEventListener("click", () => Sito.soglia(scene[attuale]));
   addEventListener("pageshow", () => Sito.soglia(null));
 
   mostra(0);

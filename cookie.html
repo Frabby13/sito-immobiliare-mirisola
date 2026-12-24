@@ -15,43 +15,29 @@
   <script src="assets/js/config.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </head>
-<body class="">
+<body class="lg:flex lg:min-h-svh lg:flex-col ">
   <a href="#contenuto" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-carta focus:px-4 focus:py-3">Vai al contenuto</a>
 
-  <aside class="vt-barra fixed inset-y-0 left-0 z-30 hidden w-barra flex-col overflow-y-auto border-r border-inchiostro/10 bg-carta px-8 py-7 lg:flex">
-    <a href="index.html" class="marchio min-h-11 justify-center" aria-label="Immobiliare Mirisola, home">
+  <header class="vt-testata sticky top-0 z-30 border-b border-inchiostro/10 bg-carta">
+    <div class="flex h-16 items-center justify-between gap-4 pr-4 pl-8 lg:h-18 lg:px-margine">
+      <a href="index.html" class="marchio min-h-11 justify-center" aria-label="Immobiliare Mirisola, home">
         <span class="marchio-fascia">Immobiliare</span>
         <span class="marchio-nome">Mirisola</span>
       </a>
-    <div class="min-h-6 flex-1"></div>
-    <nav aria-label="Principale">
-      <ul>
+      <nav aria-label="Principale" class="hidden lg:block">
+        <ul class="flex gap-6 xl:gap-10">
           <li><a href="index.html" class="voce">Home</a></li>
           <li><a href="immobili.html" class="voce">Immobili</a></li>
           <li><a href="vendi.html" class="voce">Vendi</a></li>
           <li><a href="chi-siamo.html" class="voce">Chi siamo</a></li>
           <li><a href="contatti.html" class="voce">Contatti</a></li>
-      </ul>
-    </nav>
-    <div class="min-h-6 flex-[2]"></div>
-    <div class="text-nota text-inchiostro/80">
-      <address class="flex flex-col items-start not-italic">
+        </ul>
+      </nav>
+      <div class="hidden items-center gap-6 lg:flex">
+        <a href="mailto:info@immobiliaremirisola.it" data-mail class="tocco hidden! hover:text-accento xl:inline-flex! break-all"><span data-testo>info@immobiliaremirisola.it</span></a>
         <a href="contatti.html#recapiti" data-tel class="tocco hover:text-accento"><span data-testo>[TELEFONO]</span></a>
-        <a href="mailto:info@immobiliaremirisola.it" data-mail class="tocco hover:text-accento break-all"><span data-testo>info@immobiliaremirisola.it</span></a>
-      </address>
-      <p class="mb-3">[SOCIAL]</p>
-      <p>P.IVA [P.IVA]<br>REA [REA]</p>
-        <p class="flex gap-4"><a class="tocco hover:text-accento" href="privacy.html">Privacy</a><a class="tocco hover:text-accento" href="cookie.html">Cookie</a></p>
-    </div>
-  </aside>
-
-  <header class="sticky top-0 z-30 flex h-16 items-center justify-between gap-2 border-b border-inchiostro/10 bg-carta pr-4 pl-8 lg:hidden">
-      <a href="index.html" class="marchio min-h-11 justify-center" aria-label="Immobiliare Mirisola, home">
-        <span class="marchio-fascia">Immobiliare</span>
-        <span class="marchio-nome">Mirisola</span>
-      </a>
-    <div class="flex items-center">
-      <a href="contatti.html#recapiti" data-tel class="tocco justify-center" aria-label="Telefono">
+      </div>
+      <a href="contatti.html#recapiti" data-tel class="tocco justify-center lg:hidden" aria-label="Telefono">
         <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
       </a>
     </div>
@@ -67,7 +53,7 @@
     </ul>
   </nav>
 
-  <main id="contenuto" class="min-h-svh px-margine py-12 lg:ml-barra">
+  <main id="contenuto" class="min-h-svh px-margine py-12">
     <h1 class="titolo">Informativa sui cookie</h1>
     <p class="misura mt-6 border border-accento p-4">Testo segnaposto. Prima di pubblicare fallo scrivere o verificare da un professionista.</p>
     <h2 class="sottotitolo mt-10">Cosa usa questo sito</h2>
@@ -79,14 +65,12 @@
     <p class="misura mt-10 text-inchiostro/80">Ultimo aggiornamento: [DATA]</p>
   </main>
 
-  <div class="lg:ml-barra">
-  <footer class="border-t border-inchiostro/20 bg-carta px-margine py-8 text-nota text-inchiostro/80 lg:hidden">
-    <p class="mb-2">Immobiliare Mirisola, [INDIRIZZO]</p>
-    <p class="flex flex-wrap gap-x-6"><a href="contatti.html#recapiti" data-tel class="tocco hover:text-accento"><span data-testo>[TELEFONO]</span></a><a href="mailto:info@immobiliaremirisola.it" data-mail class="tocco hover:text-accento break-all"><span data-testo>info@immobiliaremirisola.it</span></a></p>
-    <p class="mb-3">[SOCIAL]</p>
-    <p>P.IVA [P.IVA]<br>REA [REA]</p>
-        <p class="flex gap-4"><a class="tocco hover:text-accento" href="privacy.html">Privacy</a><a class="tocco hover:text-accento" href="cookie.html">Cookie</a></p>
+  <footer class="bg-cipria px-margine py-6 text-nota text-inchiostro/80 lg:flex lg:flex-wrap lg:items-center lg:justify-between lg:gap-x-8 lg:py-1">
+    <p>Immobiliare Mirisola, [INDIRIZZO]</p>
+    <p class="flex flex-wrap gap-x-6 lg:contents"><a href="contatti.html#recapiti" data-tel class="tocco hover:text-accento"><span data-testo>[TELEFONO]</span></a><a href="mailto:info@immobiliaremirisola.it" data-mail class="tocco hover:text-accento break-all"><span data-testo>info@immobiliaremirisola.it</span></a></p>
+    <p>[SOCIAL]</p>
+    <p>P.IVA [P.IVA], REA [REA]</p>
+    <p class="flex gap-4"><a class="tocco hover:text-accento" href="privacy.html">Privacy</a><a class="tocco hover:text-accento" href="cookie.html">Cookie</a></p>
   </footer>
-  </div>
 </body>
 </html>

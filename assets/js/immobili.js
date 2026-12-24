@@ -7,7 +7,6 @@
   const lista = document.getElementById("risultati");
   const conteggio = document.getElementById("conteggio");
   const vuoto = document.getElementById("vuoto");
-  const notaPrezzo = document.getElementById("nota-prezzo");
   const modello = document.getElementById("modello-voce");
   const campi = ["contratto", "tipologia", "zona", "prezzo", "superficie", "locali", "ordine"];
   const nomi = { contratto: "il contratto", tipologia: "la tipologia", zona: "la zona", prezzo: "il prezzo massimo", superficie: "la superficie minima", locali: "il numero di locali" };
@@ -33,12 +32,11 @@
     const contratto = modulo.elements.contratto.value;
     const select = modulo.elements.prezzo;
     const prima = select.value;
-    select.replaceChildren(new Option("Qualsiasi", ""));
+    select.replaceChildren(new Option(tetti[contratto] ? "Qualsiasi prezzo" : "Prezzo", ""));
     (tetti[contratto] || []).forEach((t) => select.add(new Option("€ " + Sito.numero(t), t)));
     select.value = prima;
     if (select.selectedIndex < 0) select.value = "";
     select.disabled = !tetti[contratto];
-    notaPrezzo.hidden = !select.disabled;
   }
 
   function valori() {
@@ -78,9 +76,7 @@
       nome: casa.nome,
       zona: casa.zona + (casa.contratto === "affitto" ? ", in affitto" : ", in vendita"),
       prezzo: Sito.prezzo(casa),
-      superficie: Sito.numero(casa.superficie) + " m²",
-      locali: casa.locali,
-      classe: casa.classeEnergetica
+      misure: Sito.numero(casa.superficie) + " m², " + casa.locali + " locali, classe " + casa.classeEnergetica
     };
     Object.keys(testo).forEach((k) => { nodo.querySelector("[data-" + k + "]").textContent = testo[k]; });
     return nodo;

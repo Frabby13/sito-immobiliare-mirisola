@@ -16,43 +16,29 @@
   <script src="assets/js/main.js" defer></script>
   <script src="assets/js/form.js" defer></script>
 </head>
-<body class="">
+<body class="lg:flex lg:min-h-svh lg:flex-col ">
   <a href="#contenuto" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-carta focus:px-4 focus:py-3">Vai al contenuto</a>
 
-  <aside class="vt-barra fixed inset-y-0 left-0 z-30 hidden w-barra flex-col overflow-y-auto border-r border-inchiostro/10 bg-carta px-8 py-7 lg:flex">
-    <a href="index.html" class="marchio min-h-11 justify-center" aria-label="Immobiliare Mirisola, home">
+  <header class="vt-testata sticky top-0 z-30 border-b border-inchiostro/10 bg-carta">
+    <div class="flex h-16 items-center justify-between gap-4 pr-4 pl-8 lg:h-18 lg:px-margine">
+      <a href="index.html" class="marchio min-h-11 justify-center" aria-label="Immobiliare Mirisola, home">
         <span class="marchio-fascia">Immobiliare</span>
         <span class="marchio-nome">Mirisola</span>
       </a>
-    <div class="min-h-6 flex-1"></div>
-    <nav aria-label="Principale">
-      <ul>
+      <nav aria-label="Principale" class="hidden lg:block">
+        <ul class="flex gap-6 xl:gap-10">
           <li><a href="index.html" class="voce">Home</a></li>
           <li><a href="immobili.html" class="voce">Immobili</a></li>
           <li><a href="vendi.html" class="voce" aria-current="page">Vendi</a></li>
           <li><a href="chi-siamo.html" class="voce">Chi siamo</a></li>
           <li><a href="contatti.html" class="voce">Contatti</a></li>
-      </ul>
-    </nav>
-    <div class="min-h-6 flex-[2]"></div>
-    <div class="text-nota text-inchiostro/80">
-      <address class="flex flex-col items-start not-italic">
+        </ul>
+      </nav>
+      <div class="hidden items-center gap-6 lg:flex">
+        <a href="mailto:info@immobiliaremirisola.it" data-mail class="tocco hidden! hover:text-accento xl:inline-flex! break-all"><span data-testo>info@immobiliaremirisola.it</span></a>
         <a href="contatti.html#recapiti" data-tel class="tocco hover:text-accento"><span data-testo>[TELEFONO]</span></a>
-        <a href="mailto:info@immobiliaremirisola.it" data-mail class="tocco hover:text-accento break-all"><span data-testo>info@immobiliaremirisola.it</span></a>
-      </address>
-      <p class="mb-3">[SOCIAL]</p>
-      <p>P.IVA [P.IVA]<br>REA [REA]</p>
-        <p class="flex gap-4"><a class="tocco hover:text-accento" href="privacy.html">Privacy</a><a class="tocco hover:text-accento" href="cookie.html">Cookie</a></p>
-    </div>
-  </aside>
-
-  <header class="sticky top-0 z-30 flex h-16 items-center justify-between gap-2 border-b border-inchiostro/10 bg-carta pr-4 pl-8 lg:hidden">
-      <a href="index.html" class="marchio min-h-11 justify-center" aria-label="Immobiliare Mirisola, home">
-        <span class="marchio-fascia">Immobiliare</span>
-        <span class="marchio-nome">Mirisola</span>
-      </a>
-    <div class="flex items-center">
-      <a href="contatti.html#recapiti" data-tel class="tocco justify-center" aria-label="Telefono">
+      </div>
+      <a href="contatti.html#recapiti" data-tel class="tocco justify-center lg:hidden" aria-label="Telefono">
         <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
       </a>
     </div>
@@ -68,34 +54,34 @@
     </ul>
   </nav>
 
-  <main id="contenuto" class="min-h-svh lg:ml-barra">
+  <main id="contenuto" class="lg:flex-1">
     <section class="relative flex min-h-[60svh] items-end lg:min-h-[70svh]">
       <div class="absolute inset-0 overflow-hidden bg-velo"><img src="assets/img/pagina-2-1620.webp" srcset="assets/img/pagina-2-480.webp 480w, assets/img/pagina-2-960.webp 960w, assets/img/pagina-2-1620.webp 1620w, assets/img/pagina-2-2400.webp 2400w" sizes="(min-width: 64rem) 85vw, 170vw" width="1620" height="1080" alt="Corridoio chiaro con porte aperte una dietro l'altra e parquet" class="riempi" fetchpriority="high"></div>
       <div class="velo-basso absolute inset-0"></div>
       <div class="velo-sinistro absolute inset-0"></div>
       <div class="su-foto relative px-margine pt-40 pb-10">
         <h1 class="titolo">Vendi la tua casa</h1>
-        <p class="mt-4 max-w-[40ch]">Si parte da una visita, si finisce dal notaio. In mezzo sai sempre a che punto sei.</p>
         <a href="#valutazione" class="pulsante mt-6">Richiedi una valutazione</a>
       </div>
     </section>
     <section aria-labelledby="titolo-percorso">
-      <h2 id="titolo-percorso" class="sottotitolo px-margine pt-12 pb-6">Il percorso, in cinque passi</h2>
-      <ol class="grid gap-px bg-inchiostro/20 py-px sm:grid-cols-2 xl:grid-cols-5">
-        <li class="bg-carta px-margine py-8 xl:px-7"><p class="cifre text-4xl font-extralight text-accento" aria-hidden="true">1</p><h3 class="mt-4 text-xl">Sopralluogo</h3><p class="mt-2 max-w-[36ch]">Veniamo a vedere la casa. Guardiamo luce, stato degli impianti, documenti.</p></li>
-        <li class="bg-carta px-margine py-8 xl:px-7"><p class="cifre text-4xl font-extralight text-accento" aria-hidden="true">2</p><h3 class="mt-4 text-xl">Valutazione</h3><p class="mt-2 max-w-[36ch]">Ti diamo un prezzo e ti mostriamo su quali vendite e annunci della zona lo basiamo.</p></li>
-        <li class="bg-carta px-margine py-8 xl:px-7"><p class="cifre text-4xl font-extralight text-accento" aria-hidden="true">3</p><h3 class="mt-4 text-xl">Preparazione</h3><p class="mt-2 max-w-[36ch]">Raccogliamo planimetria, visure e attestato energetico. Sistemiamo le stanze e le fotografiamo.</p></li>
-        <li class="bg-carta px-margine py-8 xl:px-7"><p class="cifre text-4xl font-extralight text-accento" aria-hidden="true">4</p><h3 class="mt-4 text-xl">Visite</h3><p class="mt-2 max-w-[36ch]">Accompagniamo noi chi viene a vedere. Dopo ogni visita ti riferiamo cosa ha detto.</p></li>
-        <li class="bg-carta px-margine py-8 xl:px-7 sm:col-span-2 xl:col-span-1"><p class="cifre text-4xl font-extralight text-accento" aria-hidden="true">5</p><h3 class="mt-4 text-xl">Rogito</h3><p class="mt-2 max-w-[36ch]">Seguiamo proposta, preliminare e atto dal notaio, fino alla consegna delle chiavi.</p></li>
-      </ol>
+      <div class="px-margine py-12">
+        <h2 id="titolo-percorso" class="sottotitolo">Come si vende</h2>
+        <ol class="mt-4 max-w-2xl list-decimal space-y-3 pl-5">
+          <li><strong class="font-semibold">Sopralluogo.</strong> Veniamo a vedere la casa. Guardiamo luce, stato degli impianti, documenti.</li>
+          <li><strong class="font-semibold">Valutazione.</strong> Ti diamo un prezzo e ti mostriamo su quali vendite e annunci della zona lo basiamo.</li>
+          <li><strong class="font-semibold">Preparazione.</strong> Raccogliamo planimetria, visure e attestato energetico. Sistemiamo le stanze e le fotografiamo.</li>
+          <li><strong class="font-semibold">Visite.</strong> Accompagniamo noi chi viene a vedere. Dopo ogni visita ti riferiamo cosa ha detto.</li>
+          <li><strong class="font-semibold">Rogito.</strong> Seguiamo proposta, preliminare e atto dal notaio, fino alla consegna delle chiavi.</li>
+        </ol>
+      </div>
     </section>
-    <section id="valutazione" class="scroll-mt-16 bg-cipria px-margine py-14 lg:scroll-mt-0" aria-labelledby="titolo-valutazione">
+    <section id="valutazione" class="scroll-mt-20 bg-cipria px-margine py-14 lg:scroll-mt-24" aria-labelledby="titolo-valutazione">
       <div class="max-w-2xl">
         <h2 id="titolo-valutazione" class="sottotitolo">Richiedi una valutazione</h2>
-        <p class="misura mt-2">Tre passaggi. Puoi tornare indietro senza perdere quello che hai scritto.</p>
         <form data-modulo="valutazione" method="post" class="mt-8 grid grid-cols-1 gap-y-6" data-conferma="Ti chiamiamo per fissare il sopralluogo. La valutazione arriva dopo che abbiamo visto la casa.">
-          <ol class="solo-js grid grid-cols-3 gap-3" aria-label="Avanzamento">
-            <li data-tappa class="border-t-2 border-accento pt-2"><span class="cifre">1 di 3</span><br>Immobile</li><li data-tappa class="border-t-2 border-inchiostro/25 pt-2"><span class="cifre">2 di 3</span><br>Stato</li><li data-tappa class="border-t-2 border-inchiostro/25 pt-2"><span class="cifre">3 di 3</span><br>Contatti</li>
+          <ol class="solo-js flex flex-wrap gap-6" aria-label="Avanzamento">
+            <li data-tappa>1. Immobile</li><li data-tappa>2. Stato</li><li data-tappa>3. Contatti</li>
           </ol>
           <fieldset data-passo class="grid min-w-0 grid-cols-1 gap-x-6 gap-y-4 sm:grid-cols-2">
             <legend class="sr-only">L'immobile</legend>
@@ -136,14 +122,12 @@
     </section>
   </main>
 
-  <div class="lg:ml-barra">
-  <footer class="border-t border-inchiostro/20 bg-carta px-margine py-8 text-nota text-inchiostro/80 lg:hidden">
-    <p class="mb-2">Immobiliare Mirisola, [INDIRIZZO]</p>
-    <p class="flex flex-wrap gap-x-6"><a href="contatti.html#recapiti" data-tel class="tocco hover:text-accento"><span data-testo>[TELEFONO]</span></a><a href="mailto:info@immobiliaremirisola.it" data-mail class="tocco hover:text-accento break-all"><span data-testo>info@immobiliaremirisola.it</span></a></p>
-    <p class="mb-3">[SOCIAL]</p>
-    <p>P.IVA [P.IVA]<br>REA [REA]</p>
-        <p class="flex gap-4"><a class="tocco hover:text-accento" href="privacy.html">Privacy</a><a class="tocco hover:text-accento" href="cookie.html">Cookie</a></p>
+  <footer class="bg-cipria px-margine py-6 text-nota text-inchiostro/80 lg:flex lg:flex-wrap lg:items-center lg:justify-between lg:gap-x-8 lg:py-1">
+    <p>Immobiliare Mirisola, [INDIRIZZO]</p>
+    <p class="flex flex-wrap gap-x-6 lg:contents"><a href="contatti.html#recapiti" data-tel class="tocco hover:text-accento"><span data-testo>[TELEFONO]</span></a><a href="mailto:info@immobiliaremirisola.it" data-mail class="tocco hover:text-accento break-all"><span data-testo>info@immobiliaremirisola.it</span></a></p>
+    <p>[SOCIAL]</p>
+    <p>P.IVA [P.IVA], REA [REA]</p>
+    <p class="flex gap-4"><a class="tocco hover:text-accento" href="privacy.html">Privacy</a><a class="tocco hover:text-accento" href="cookie.html">Cookie</a></p>
   </footer>
-  </div>
 </body>
 </html>
