@@ -3,7 +3,7 @@
 ## Fotografie
 
 Tutte di **Max Vakhtbovych** (https://www.pexels.com/@artbovich/), con licenza Pexels (https://www.pexels.com/license/).
-Sono state ritagliate in 3:2, convertite in WebP e virate leggermente al caldo.
+Sono state ritagliate in 3:2 e convertite in WebP.
 Sono foto di archivio: non ritraggono immobili in vendita né la sede dell'agenzia.
 
 | File in `assets/img` | Originale |
@@ -87,4 +87,4 @@ Sono foto di archivio: non ritraggono immobili in vendita né la sede dell'agenz
 
 ## Carattere
 
-Outfit, licenza SIL Open Font License 1.1 (`assets/fonts/OFL.txt`).
+Marcellus e Source Sans 3, licenza SIL Open Font License 1.1 (`assets/fonts/OFL.txt`).

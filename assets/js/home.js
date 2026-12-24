@@ -21,11 +21,8 @@
   /* Scene */
   const scene = [...document.querySelectorAll("[data-scena]")];
   const testi = [...document.querySelectorAll("[data-didascalia]")];
-  const conta = document.getElementById("conta-scene");
-  const pausa = document.getElementById("pausa");
   const ridotto = matchMedia("(prefers-reduced-motion: reduce)");
   let attuale = 0;
-  let inPausa = false;
   let fuoco = false;
   let timer;
 
@@ -45,24 +42,17 @@
       t.classList.toggle("attiva", suo);
       t.inert = !suo;
     });
-    conta.textContent = "0" + (attuale + 1) + " / 0" + scene.length;
     setTimeout(() => carica((attuale + 1) % scene.length), 2500);
   }
 
   function programma() {
     clearInterval(timer);
-    if (inPausa || fuoco || ridotto.matches || document.hidden) return;
+    if (fuoco || ridotto.matches || document.hidden) return;
     timer = setInterval(() => mostra(attuale + 1), 7000);
   }
 
-  pausa.addEventListener("click", () => {
-    inPausa = !inPausa;
-    pausa.textContent = inPausa ? "Riprendi" : "Pausa";
-    programma();
-  });
-  document.getElementById("successiva").addEventListener("click", () => { mostra(attuale + 1); programma(); });
   document.addEventListener("visibilitychange", programma);
-  ridotto.addEventListener("change", () => { pausa.hidden = ridotto.matches; programma(); });
+  ridotto.addEventListener("change", programma);
 
   /* La casa non cambia sotto il puntatore della tastiera */
   const didascalie = document.getElementById("didascalie");
@@ -74,7 +64,6 @@
   });
   addEventListener("pageshow", () => Sito.soglia(null));
 
-  pausa.hidden = ridotto.matches;
   mostra(0);
   programma();
 })();

@@ -10,13 +10,13 @@
     document.getElementById("scheda").hidden = true;
     document.getElementById("barra-azioni").hidden = true;
     document.getElementById("assente").hidden = false;
-    document.title = "Immobile non trovato | [NOME AGENZIA]";
+    document.title = "Immobile non trovato | Immobiliare Mirisola";
     return;
   }
 
   const scrivi = (campo, valore) => document.querySelectorAll("[data-c='" + campo + "']").forEach((e) => { e.textContent = valore; });
 
-  document.title = casa.nome + ", " + casa.zona + " | [NOME AGENZIA]";
+  document.title = casa.nome + ", " + casa.zona + " | Immobiliare Mirisola";
   document.querySelector("meta[name='description']").content = casa.descrizione.slice(0, 155);
 
   const affitto = casa.contratto === "affitto";
@@ -38,8 +38,8 @@
   scrivi("tipologia", casa.tipologia);
   document.querySelectorAll("[data-classe]").forEach((e) => {
     if (e.dataset.classe === casa.classeEnergetica) {
-      e.classList.remove("border-calce/25");
-      e.classList.add("border-ottone", "bg-calce", "text-notte", "font-medium");
+      e.classList.remove("border-inchiostro/25");
+      e.classList.add("border-accento", "bg-accento", "text-carta", "font-semibold");
       e.setAttribute("aria-current", "true");
     }
   });

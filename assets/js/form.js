@@ -58,8 +58,8 @@
       passi.forEach((p, i) => { p.hidden = i !== n; });
       modulo.querySelectorAll("[data-tappa]").forEach((t, i) => {
         const attuale = i === n;
-        t.classList.toggle("border-ottone", i <= n);
-        t.classList.toggle("border-calce/25", i > n);
+        t.classList.toggle("border-accento", i <= n);
+        t.classList.toggle("border-inchiostro/25", i > n);
         if (attuale) t.setAttribute("aria-current", "step");
         else t.removeAttribute("aria-current");
       });
@@ -95,7 +95,7 @@
       const mail = document.createElement("a");
       mail.className = "collegamento tocco";
       mail.href = config.email ? "mailto:" + config.email : "contatti.html#recapiti";
-      mail.textContent = "Scrivi a " + (config.email || "[EMAIL]");
+      mail.textContent = "Scrivi a " + (config.email || "info@immobiliaremirisola.it");
       riga.append(tel, mail);
       return riga;
     }
@@ -111,7 +111,7 @@
 
       if (!config.endpoint) {
         esito.replaceChildren(
-          paragrafo("Questo modulo non è ancora collegato, quindi la richiesta non è partita.", "text-avviso"),
+          paragrafo("Questo modulo non è ancora collegato, quindi la richiesta non è partita.", "text-errore"),
           paragrafo("I dati che hai scritto restano qui. Intanto puoi raggiungerci così:"),
           alternative());
         esito.focus();
@@ -136,7 +136,7 @@
         esito.replaceChildren(paragrafo("Richiesta inviata.", "sottotitolo"), paragrafo(modulo.dataset.conferma, "misura"));
       } catch (errore) {
         esito.replaceChildren(
-          paragrafo("La richiesta non è partita. Controlla la connessione e premi di nuovo, oppure contattaci.", "text-avviso"),
+          paragrafo("La richiesta non è partita. Controlla la connessione e premi di nuovo, oppure contattaci.", "text-errore"),
           alternative());
         bottone.disabled = false;
         bottone.textContent = etichetta;

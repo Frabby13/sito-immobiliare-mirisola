@@ -7,6 +7,6 @@
 window.CONFIG = {
   telefono: "",   // es. "+39 000 000 0000"
   whatsapp: "",   // solo cifre con prefisso, es. "390000000000"
-  email: "",      // es. "info@esempio.it"
+  email: "info@immobiliaremirisola.it",
   endpoint: ""    // URL che riceve i moduli con una richiesta POST in JSON
 };

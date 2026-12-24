@@ -1,4 +1,4 @@
-/* Comune a tutte le pagine: menu mobile, contatti, funzioni di servizio. */
+/* Comune a tutte le pagine: contatti e funzioni di servizio. */
 (function () {
   "use strict";
 
@@ -54,31 +54,4 @@
       a.href = "https://wa.me/" + config.whatsapp.replace(/\D/g, "");
     });
   }
-
-  /* Menu a tutto schermo */
-  const menu = document.getElementById("menu");
-  if (!menu || !menu.showPopover) return;
-  const apri = document.querySelector("[popovertarget='menu']");
-
-  menu.addEventListener("toggle", (evento) => {
-    const aperto = evento.newState === "open";
-    document.querySelectorAll("body > *:not(#menu):not(script)").forEach((e) => { e.inert = aperto; });
-    document.documentElement.classList.toggle("overflow-hidden", aperto);
-    apri.setAttribute("aria-expanded", String(aperto));
-    if (aperto) menu.querySelector("button").focus();
-    else if (document.activeElement === document.body || menu.contains(document.activeElement)) apri.focus();
-  });
-
-  menu.addEventListener("keydown", (evento) => {
-    if (evento.key !== "Tab") return;
-    const elementi = [...menu.querySelectorAll("a[href], button")].filter((e) => e.offsetParent !== null);
-    const primo = elementi[0];
-    const ultimo = elementi[elementi.length - 1];
-    if (evento.shiftKey && document.activeElement === primo) { evento.preventDefault(); ultimo.focus(); }
-    else if (!evento.shiftKey && document.activeElement === ultimo) { evento.preventDefault(); primo.focus(); }
-  });
-
-  matchMedia("(min-width: 64rem)").addEventListener("change", (e) => {
-    if (e.matches && menu.matches(":popover-open")) menu.hidePopover();
-  });
 })();

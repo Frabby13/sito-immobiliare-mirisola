@@ -1,4 +1,4 @@
-/* Elenco: filtri riflessi nell'URL, ordinamento, scacchiera. */
+/* Elenco: filtri riflessi nell'URL, ordinamento, griglia. */
 (function () {
   "use strict";
 
@@ -72,7 +72,7 @@
     const img = nodo.querySelector("img");
     img.alt = casa.immagini[0].alt;
     img.loading = i < 2 ? "eager" : "lazy";
-    Sito.foto(img, casa.immagini[0].src, "(min-width: 90rem) 22vw, (min-width: 64rem) 42vw, (min-width: 40rem) 50vw, 100vw");
+    Sito.foto(img, casa.immagini[0].src, "(min-width: 80rem) 28vw, (min-width: 64rem) 42vw, (min-width: 40rem) 50vw, 100vw");
     nodo.querySelectorAll("a").forEach((a) => { a.href = Sito.scheda(casa); });
     const testo = {
       nome: casa.nome,
