@@ -1,4 +1,4 @@
-/* Moduli: controllo dei campi, passi, invio. */
+/* Moduli: controllo dei campi e invio. */
 (function () {
   "use strict";
 
@@ -40,43 +40,13 @@
   document.querySelectorAll("form[data-modulo]").forEach((modulo) => {
     modulo.noValidate = true;
     const esito = modulo.querySelector("[data-esito]");
-    const passi = [...modulo.querySelectorAll("[data-passo]")];
-    let passo = 0;
-
     modulo.addEventListener("focusout", (e) => {
       const campo = e.target;
       if (!campo.matches("input, select, textarea")) return;
-      // Non rimproverare chi sta premendo "Indietro"
-      if (e.relatedTarget && e.relatedTarget.matches("[data-indietro]")) return;
       controlla(campo);
     });
     modulo.addEventListener("input", (e) => { if (e.target.getAttribute("aria-invalid") === "true") controlla(e.target); });
     modulo.addEventListener("change", (e) => { if (e.target.type === "checkbox") controlla(e.target); });
-
-    function vaiAlPasso(n, conFuoco) {
-      passo = n;
-      passi.forEach((p, i) => { p.hidden = i !== n; });
-      modulo.querySelectorAll("[data-tappa]").forEach((t, i) => {
-        const attuale = i === n;
-        t.classList.toggle("border-accento", i <= n);
-        t.classList.toggle("border-inchiostro/25", i > n);
-        if (attuale) t.setAttribute("aria-current", "step");
-        else t.removeAttribute("aria-current");
-      });
-      modulo.querySelector("[data-indietro]").hidden = n === 0;
-      modulo.querySelector("[data-avanti]").hidden = n === passi.length - 1;
-      modulo.querySelector("[type='submit']").hidden = n !== passi.length - 1;
-      esito.replaceChildren();
-      if (conFuoco) passi[n].querySelector("input, select, textarea").focus();
-    }
-
-    if (passi.length) {
-      modulo.querySelector("[data-avanti]").addEventListener("click", () => {
-        if (controllaTutti(passi[passo])) vaiAlPasso(passo + 1, true);
-      });
-      modulo.querySelector("[data-indietro]").addEventListener("click", () => vaiAlPasso(passo - 1, true));
-      vaiAlPasso(0, false);
-    }
 
     function paragrafo(testo, classe) {
       const p = document.createElement("p");
@@ -102,11 +72,6 @@
 
     modulo.addEventListener("submit", async (e) => {
       e.preventDefault();
-      // Invio da tastiera in un passo intermedio: va avanti
-      if (passi.length && passo < passi.length - 1) {
-        if (controllaTutti(passi[passo])) vaiAlPasso(passo + 1, true);
-        return;
-      }
       if (!controllaTutti(modulo)) return;
 
       if (!config.endpoint) {

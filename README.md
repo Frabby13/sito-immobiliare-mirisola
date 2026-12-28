@@ -48,7 +48,7 @@ Inoltre:
 - Le foto sono di archivio (vedi `CREDITS.md`), compresa quella usata per l'ufficio.
 - Privacy e cookie vanno verificati da un professionista.
 - Le fasce orarie delle visite (9–13, 13–15, 15–19) nel modulo di prenotazione.
-- I testi "Come lavoriamo" e i cinque passi di "Vendi" descrivono un modo di lavorare: confermali o correggili.
+- Il testo "Come lavoriamo" descrive un modo di lavorare: confermalo o correggilo.
 - `404.html` usa percorsi relativi: se l'hosting la mostra per indirizzi dentro sottocartelle, stile e immagini non si caricano.
 
 ## Foto

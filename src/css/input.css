@@ -153,8 +153,6 @@
 
   .zoomabile { overflow: hidden; }
   
-  [data-tappa][aria-current="step"] { color: var(--color-accento); font-weight: 700; }
-
   .barra-galleria { display: flex; align-items: center; height: 2.75rem; flex: 1; min-width: 0.75rem; }
   .barra-galleria::before { content: ""; display: block; width: 100%; height: 2px; background: color-mix(in srgb, var(--color-inchiostro) 40%, transparent); }
   .barra-galleria[aria-current="true"]::before { background: var(--color-accento); height: 3px; }
